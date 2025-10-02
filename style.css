@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: linear-gradient(to right,#44a1e7,#e515fd);
+}
+.navbarr{
+    
+    background-color: white;
+    padding: 20px;
+
+    justify-items: center;
+    background-color: #44a1e7;
+    
+}
+#logo{
+    width: 40px;
+    height: 25px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    float: right;
+    background-color: ;
+    
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    background-color: #e515fd;
+    color: white;
+    
+}
+.main{
+     justify-items: center;
+}
+.sub{
+    background-color:floralwhite;
+    width: 250px;
+    padding: 40px;
+    margin: 30px; 
+    border-radius: 10px;
+    align-items: center;
+    /* justify-content: center; */
+    /* justify-items: center; */
+}
+.heading{
+    padding: 20px;
+    padding-left: 80px;
+}
+h4{
+    padding: 10px;
+}
+
+input{
+    border-style:none;
+    height: 30px;
+    width: 250px;
+    margin-bottom: 20px;
+    
+}
+::placeholder{
+    padding: 10px;
+    
+}
+#forget{
+    padding-left: 100px;
+    
+    
+}
+button{
+    background-image: linear-gradient(to right,#44a1e7,#e515fd);
+    padding: 10px 100px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#text1{
+padding-left: 70px;
+margin-bottom: 10%;
+}
+.fa {
+  padding: 20px;
+  font-size: 25px;
+  border-radius: 90px;
+  text-align: center;
+  text-decoration: none;
+  margin-left: 20px;
+  
+}
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3B5998;
+  color: white;
+}
+
+.fa-twitter {
+  background: #55ACEE;
+  color: white;
+}
+
+.fa-google {
+  background: #dd4b39;
+  color: white;
+}
+#text2{
+padding-left: 70px;
+margin-bottom: 5%;
+
+}
+
+#signup{
+    padding-left: 100px;
+}

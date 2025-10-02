@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Report Form</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color: #f0f0f0; padding: 20px;">
+    <div style="max-width: 600px; margin: auto; background-color: white; border: 1px solid #ccc; padding: 20px; border-radius: 5px;">
+        <h1 style="text-align: center; color: #000;">REPORT FORM</h1>
+
+       
+        <div style="background-color: #000; color: #00FFFF; text-align: center; padding: 10px; font-size: 24px; font-weight: bold; margin-bottom: 10px;">
+            INFORMATION TABLE
+        </div>
+
+        <form style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+
+            
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">NAME</label>
+            <input type="text" name="name" placeholder="ENTER YOUR FULL NAME" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;" required>
+
+        
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">EMAIL</label>
+            <input type="email" name="email" placeholder="ENTER AN INTERNET CONTACT ADDRESS" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;" required>
+
+           
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">PASSWORD</label>
+            <input type="password" name="password" placeholder="ENTER A CODE TO IDENTIFY YOU" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;" required>
+
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">ADDRESS</label>
+            <input type="text" name="address" placeholder="COMPLETE ADDRESS" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;" required>
+
+            
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">COUNTRY</label>
+            <select name="country" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;">
+                <option value="">Select Country</option>
+                <option value="Australia">Australia</option>
+                <option value="Bangladesh">Bangladesh</option>
+                <option value="Canada">Canada</option>
+                <option value="India">India</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="Russia">Russia</option>
+                <option value="United States">United States</option>
+            </select>
+
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">GENDER</label>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <input type="radio" name="gender" value="male" id="male" style="margin: 0;">
+                <label for="male" style="font-size: 14px; margin: 0;">MALE</label>
+                <input type="radio" name="gender" value="female" id="female" style="margin: 0;">
+                <label for="female" style="font-size: 14px; margin: 0;">FEMALE</label>
+            </div>
+
+           
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">HOBBIES</label>
+            <div style="display: flex; flex-direction: column; gap: 5px;">
+                <label style="font-size: 14px;"><input type="checkbox" name="hobby" value="reading"> READING</label>
+                <label style="font-size: 14px;"><input type="checkbox" name="hobby" value="music"> LISTENING MUSIC</label>
+                <label style="font-size: 14px;"><input type="checkbox" name="hobby" value="gardening"> GARDENING</label>
+                <label style="font-size: 14px;"><input type="checkbox" name="hobby" value="swimming"> SWIMMING</label>
+                <label style="font-size: 14px;"><input type="checkbox" name="hobby" value="athletics"> ATHLETICS</label>
+                <p style="margin: 10px 0 0 0; font-size: 14px; font-weight: bold;">CHECK ALL THAT APPLY</p>
+            </div>
+
+            
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">YOUR WEB SITE</label>
+            <div>
+                <input type="url" name="website" placeholder="http://" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;">
+                <div style="font-size: 12px; color: #666; margin-top: 5px;">
+                    PROVIDE YOUR WEB SITE URL IF EXISTS (Not Necessary)
+                </div>
+            </div>
+
+           
+            <label style="font-weight: bold; text-align: right; padding: 10px 0;">OTHER INFORMATION ABOUT YOU</label>
+            <textarea name="other_info" rows="4" cols="30" placeholder="WRITE ANY OTHER INFORMATION THAT IS NOT PRESENT HERE" style="width: 100%; padding: 5px; border: 1px solid #ccc; border-radius: 3px;"></textarea>
+
+        </form>
+
+        
+        <div style="display: flex; justify-content: space-between; margin-top: 20px; gap: 10px;">
+            <button type="submit" style="background-color: #00FFFF; color: black; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">
+                SEND IN MY REPORT
+            </button>
+            <button type="reset" style="background-color: #FF4C4C; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">
+                ERASE REPORT FORM
+            </button>
+        </div>
+    </div>
+</body>
+</html>

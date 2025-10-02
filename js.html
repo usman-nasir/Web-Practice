@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button onclick="alert('Hello')">click me</button>
+    <script>
+        document.write('Hello word');
+        //  alert("Danger")
+        // console.log("Enter youtr namr:")
+    </script>
+    <p id="demo"></p>
+    <script>
+            document.getElementById("#demo").innerHTML="hellooooooo";
+    </script>
+    
+    <p class="demoo"></p>
+    <script>
+            document.querySelector(".demoo").innerHTML="world";
+    </script>
+    <button onclick="window.print()">print</button> -->
+    <!-- 
+    <script>
+      if (true) {
+        var a = 5;
+        let b = 7;
+      }
+      console.log(a);
+      // console.log(b)
+
+      function wo() {
+        var x = 8;
+        let y = 10;
+      }
+
+      wo();
+      console.log(x);
+    </script> -->
+
+    <!-- <script>
+      const add = (a, b, c) => a + b + c;
+
+      console.log(add(5, 5, 4));
+    </script> -->
+
+    <!-- <script>
+      function outer() {
+        let count = 0;
+        function inner() {
+          count--;
+          return count;
+        }
+        return inner;
+      }
+      let counter = outer();
+      console.log(counter());
+    </script> -->
+    <!-- 
+    <input type="number" id="num1" />
+    <input type="number" id="num2" />
+    <button onclick="add()">ADD</button>
+    <button onclick="sub()">SUB</button>
+    <p id="result"></p>
+
+    <script>
+      function add() {
+        let a = parseInt(document.querySelector("#num1").value);
+        let b = parseInt(document.querySelector("#num2").value);
+        document.querySelector("#result").innerText = a + b;
+      }
+      function sub() {
+        let a = parseInt(document.querySelector("#num1").value);
+        let b = parseInt(document.querySelector("#num2").value);
+        document.querySelector("#result").innertext = a - b;
+      }
+    </script> -->
+
+    <!-- <script>
+      let fruits = ["Apple", "Mango", "Banana"];
+      fruits.push("Grapes");
+      console.log(fruits);
+      fruits.pop();
+      console.log(fruits);
+      fruits.unshift("kewi");
+      console.log(fruits);
+      fruits.shift();
+      console.log(fruits);
+    </script> -->
+
+    <!-- <script>
+      let colors = ["red", "blue", "green"];
+      // for (let i = 0; i < colors.length; i++) console.log(colors[i]);
+      for (let color of colors) {
+        console.log(color);
+      }
+      colors.forEach(function (c) {
+        console.log(c);
+      });
+    </script> -->
+
+    <!-- <script>
+      let numbers = [1, 2, 3, 4, 5];
+      let squares = numbers.map((n) => n * n * n);
+      console.log(squares);
+
+      let evens = numbers.filter((n) => {
+        return n % 2 === 0;
+      });
+      console.log(evens);
+    </script> -->
+
+    <!-- <script>
+      let numbers = [3, 4, 5, 6, 7, 8, 9, 10];
+      let sum = numbers.reduce((acc, n) => acc + n, 0);
+      console.log(sum);
+    </script> -->
+
+    <!-- <script>
+        let student = {
+            name: "usman",
+            age: "21",
+            subject: "math"
+        }
+        student.dob = new Date().getFullYear();
+        student.age = 29;
+        // delete student.dob
+        console.log(student)
+    </script> -->
+
+    <!-- 
+    <script>
+        let person = {
+            name: ["sara", "umer"],
+            age: "20",
+            greet: function() {
+                return "my name is " + this.name + " " + this.age
+            }
+        }
+        console.log(person.greet());
+    </script> -->
+
+
+
+    <!-- <script>
+        let book = {
+            name: "jhon",
+            title: "js book",
+            year: 2021
+
+        };
+        for (let key in book) {
+            console.log(key + " : " + book[key]);
+        }
+    </script> -->
+
+
+    <!-- <script>
+        let students = [{
+            name: "Ali",
+            grade: "A"
+        }, {
+            name: "usman",
+            grade: "A+"
+        }, {
+            nmae: "haider",
+            grade: "A+"
+        }]
+        students.forEach(students => {
+            console.log(students.nmae + "got" + students.grade);
+        })
+    </script> -->
+
+
+
+    <script>
+        let student = {
+            nmae: "Usman",
+            roll_no: "1",
+            marks: "100",
+            method: function() {
+                if (marks >= 40) {
+                    return "pass";
+                } else {
+                    return "fail";
+                }
+            }
+        }
+        console.log(student.method());
+    </script>
+
+</body>
+
+</html>
